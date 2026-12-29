@@ -16,5 +16,5 @@ awesome-claude-apps and awesome-claude-agents had the same files, copied by hand
 
 ## Consequences
 
-- The site is dark only. Before, it followed the setting of the visitor.
+- The site opens dark for everyone. Before, it followed the setting of the visitor. A button switches to light, and the browser remembers it.
 - Projects with many stars come first. Most of ours have no number yet and are further down, or behind their filter.
