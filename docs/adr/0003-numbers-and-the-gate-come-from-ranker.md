@@ -8,7 +8,7 @@ Every Flisk catalog should show which projects grow. [Flisk Ranker](https://rank
 
 ## Decision
 
-1. **The catalogs read Ranker's `catalog.json`** and count nothing themselves. It is the file on the branch `catalog` of flisk-sh/ranker, because ranker.flisk.si answers 403 to a GitHub runner.
+1. **The catalogs read Ranker's `catalog.json`** and count nothing themselves. It is the file on the branch `catalog` of flisk-sh/awesome-github-repos, because ranker.flisk.si answers 403 to a GitHub runner.
 2. **The README shows Ranker's live badges**, so a new number needs no commit. **The website shows the stars gained this week** and is built once a day.
 3. **What Ranker blocks is left out** of the README and the website, within a day.
 4. A project that Ranker does not follow is listed without numbers. A catalog older than three days gives no numbers either.
