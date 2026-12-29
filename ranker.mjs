@@ -1,6 +1,6 @@
 // The numbers and the safety gate, both from Flisk Ranker's catalog (docs/adr/0003). Ranker writes it every hour, on the branch
-// `catalog` of flisk-sh/ranker. ranker.flisk.si/catalog.json leads to the same file, but answers 403 to a GitHub runner.
-export const CATALOG = 'https://raw.githubusercontent.com/flisk-sh/ranker/catalog/catalog.json';
+// `catalog` of flisk-sh/awesome-github-repos. ranker.flisk.si/catalog.json leads to the same file, but answers 403 to a GitHub runner.
+export const CATALOG = 'https://raw.githubusercontent.com/flisk-sh/awesome-github-repos/catalog/catalog.json';
 const PAGE = /^https:\/\/ranker\.flisk\.si\/p\/([a-z0-9._-]+)$/i;
 const DAY = 86_400_000;
 
