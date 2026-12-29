@@ -1,0 +1,8 @@
+{
+  "name": "Ranker",
+  "text": "Projects ranked by the GitHub stars they gained, each with a live badge.",
+  "site": "https://ranker.flisk.si",
+  "repo": "flisk-sh/ranker",
+  "group": "Publish and get found",
+  "icon": "ranker"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Voto",
+  "text": "A daily launch board where votes stay sealed until the day ends.",
+  "site": "https://voto.flisk.si",
+  "repo": "flisk-sh/voto",
+  "group": "Publish and get found",
+  "icon": "voto"
+}

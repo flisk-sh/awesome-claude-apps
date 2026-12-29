@@ -1,0 +1,8 @@
+{
+  "name": "README Score",
+  "text": "Your README scored out of 100, with a fix for every miss.",
+  "site": "https://readme.flisk.si",
+  "repo": "flisk-sh/readme-score",
+  "group": "Check your work",
+  "icon": "readme-checker"
+}

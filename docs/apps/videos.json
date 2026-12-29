@@ -1,0 +1,8 @@
+{
+  "name": "Flisk Videos",
+  "text": "Search and watch open videos from PeerTube and the Internet Archive.",
+  "site": "https://videos.flisk.si",
+  "repo": "flisk-sh/videos",
+  "group": "Everyday",
+  "icon": "videos"
+}

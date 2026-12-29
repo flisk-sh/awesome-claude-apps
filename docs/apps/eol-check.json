@@ -1,0 +1,8 @@
+{
+  "name": "Still Supported",
+  "text": "Find out which versions in your project are past their end of life.",
+  "site": "https://eol-check.flisk.si",
+  "repo": "flisk-sh/eol-check",
+  "group": "Check your work",
+  "icon": "eol-check"
+}

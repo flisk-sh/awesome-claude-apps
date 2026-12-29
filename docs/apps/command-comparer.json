@@ -1,0 +1,8 @@
+{
+  "name": "Command Comparer",
+  "text": "Flisk commands next to Terraform, Compose, Tilt and more.",
+  "site": "https://cmd.flisk.si",
+  "repo": "flisk-sh/command-comparer",
+  "group": "Learn and compare",
+  "icon": "command-comparer"
+}

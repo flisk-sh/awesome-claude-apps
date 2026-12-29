@@ -1,0 +1,8 @@
+{
+  "name": "Citable",
+  "text": "Find out if AI answers can cite your site, with a fix for each problem.",
+  "site": "https://citable.flisk.si",
+  "repo": "flisk-sh/citable",
+  "group": "Publish and get found",
+  "icon": "citable"
+}

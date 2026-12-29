@@ -1,0 +1,7 @@
+{
+  "name": "md2html",
+  "text": "Turn Markdown into HTML that is safe to put on a page.",
+  "site": "https://github.com/flisk-sh/md2html",
+  "repo": "flisk-sh/md2html",
+  "group": "Build and run"
+}

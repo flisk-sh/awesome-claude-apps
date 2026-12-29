@@ -1,0 +1,8 @@
+{
+  "name": "Flisk Inference",
+  "text": "A free AI model for your apps. Get a key in a minute, without a card.",
+  "site": "https://inference.flisk.si",
+  "repo": "flisk-sh/flisk-inference",
+  "group": "Build and run",
+  "icon": "flisk-inference"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Flisk Analytics",
+  "text": "See who visits your site, without cookies and without a banner.",
+  "site": "https://analytics.flisk.si",
+  "repo": "flisk-sh/analytics",
+  "group": "Publish and get found",
+  "icon": "flisk-analytics"
+}

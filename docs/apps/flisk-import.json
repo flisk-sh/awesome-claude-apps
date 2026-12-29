@@ -1,0 +1,8 @@
+{
+  "name": "Flisk Import",
+  "text": "Turn a Procfile, Compose file or Dockerfile into Flisk services.",
+  "site": "https://github.com/flisk-sh/flisk-import",
+  "repo": "flisk-sh/flisk-import",
+  "group": "Build and run",
+  "icon": "flisk-import"
+}

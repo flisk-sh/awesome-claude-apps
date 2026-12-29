@@ -1,0 +1,8 @@
+{
+  "name": "Live Preview",
+  "text": "Share an app that runs on your GitHub as a public link.",
+  "site": "https://github.com/flisk-sh/live-preview",
+  "repo": "flisk-sh/live-preview",
+  "group": "Build and run",
+  "icon": "live-preview"
+}

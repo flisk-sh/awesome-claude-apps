@@ -1,0 +1,8 @@
+{
+  "name": "Flisk CLI",
+  "text": "Run your whole app on your laptop with one command. Claude can start, check and fix it.",
+  "site": "https://flisk.sh",
+  "repo": "flisk-sh/flisk-cli",
+  "group": "Build and run",
+  "icon": "flisk-cli"
+}

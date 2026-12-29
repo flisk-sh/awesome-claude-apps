@@ -1,0 +1,8 @@
+{
+  "name": "backtogreen",
+  "text": "Tells your Claude Code session when CI fails, so it fixes its own pull request.",
+  "site": "https://backtogreen.flisk.si",
+  "repo": "flisk-sh/failedci2claude",
+  "group": "Check your work",
+  "icon": "back-to-green"
+}

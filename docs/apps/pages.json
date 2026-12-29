@@ -1,0 +1,8 @@
+{
+  "name": "Pages",
+  "text": "Claude makes a page. One command puts it online.",
+  "site": "https://pages.flisk.si",
+  "repo": "flisk-sh/pages",
+  "group": "Publish and get found",
+  "icon": "put-my-page-online"
+}
