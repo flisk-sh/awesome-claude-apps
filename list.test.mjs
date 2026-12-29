@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import { md, render } from './build.mjs';
 import { KIND } from './kind.mjs';
 import { ADD_URL, FOLDER, problemsOf, readEntries } from './list.mjs';
-import { readCatalog, withNumbers } from './ranker.mjs';
+import { loadCatalog, readCatalog, withNumbers } from './ranker.mjs';
 import { llms, page } from './site.mjs';
 
 const good = { name: 'Good', text: 'It does one thing.', site: 'https://example.com', repo: 'me/good', group: KIND.groups.at(-1).title, ...KIND.example };
@@ -64,4 +64,13 @@ test('the README, the website and llms.txt hold every entry', () => {
 
 test('the site has the address of the catalog in its Cloudflare settings', () => {
   assert.ok(readFileSync(new URL('wrangler.toml', import.meta.url), 'utf8').includes(`pattern = "${KIND.site.replace('https://', '')}"`));
+});
+
+test('the numbers are read from the Ranker repository on GitHub, and a failed read is an error', async () => {
+  const asked = [];
+  const answer = (ok, status) => async (url) => { asked.push(url); return { ok, status, json: async () => ({ version: 1, updated: new Date().toISOString(), items: [{ repo: 'Me/Good', page: 'https://ranker.flisk.si/p/me-good', stars: 5 }] }) }; };
+  assert.equal((await loadCatalog(answer(true, 200))).get('me/good').stars, 5);
+  // Not ranker.flisk.si: it answers 403 to a GitHub runner.
+  assert.deepEqual(asked, ['https://raw.githubusercontent.com/flisk-sh/awesome-github-repos/catalog/catalog.json']);
+  await assert.rejects(loadCatalog(answer(false, 404)), /answered 404/);
 });
