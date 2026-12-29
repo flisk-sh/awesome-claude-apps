@@ -22,5 +22,7 @@ if (q) {
   q.form.addEventListener('submit', (e) => e.preventDefault());
   q.addEventListener('input', show);
   rising.addEventListener('change', show);
+  // A search in the address: /?q=voice
+  q.value = new URLSearchParams(location.search).get('q') ?? '';
   show();
 }
