@@ -1,0 +1,8 @@
+{
+  "name": "Flisk Maps",
+  "text": "A free map on open data, with directions and ideas for a day out.",
+  "site": "https://maps.flisk.si",
+  "repo": "flisk-sh/maps",
+  "group": "Everyday",
+  "icon": "maps"
+}

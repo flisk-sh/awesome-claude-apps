@@ -1,0 +1,8 @@
+{
+  "name": "Ship",
+  "text": "Paste a GitHub repository and get a live link.",
+  "site": "https://ship.flisk.si",
+  "repo": "flisk-sh/ship",
+  "group": "Build and run",
+  "icon": "ship"
+}

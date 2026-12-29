@@ -1,0 +1,8 @@
+{
+  "name": "README Diagram",
+  "text": "Turn any README into an animated diagram.",
+  "site": "https://diagram.flisk.si",
+  "repo": "flisk-sh/readme-diagram",
+  "group": "Check your work",
+  "icon": "readme-diagram"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Helpdock",
+  "text": "Your docs as a help center that answers with sources. Paused until 1 January 2027.",
+  "site": "https://helpdock.flisk.si",
+  "repo": "flisk-sh/helpdock",
+  "group": "Publish and get found",
+  "icon": "helpdock"
+}

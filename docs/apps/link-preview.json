@@ -1,0 +1,8 @@
+{
+  "name": "Link Preview",
+  "text": "Find out why a shared link looks broken in Slack, X and others.",
+  "site": "https://link-preview.flisk.si",
+  "repo": "flisk-sh/link-preview",
+  "group": "Check your work",
+  "icon": "link-preview"
+}

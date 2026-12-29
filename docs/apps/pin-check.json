@@ -1,0 +1,8 @@
+{
+  "name": "Actions Pin Check",
+  "text": "Find out which GitHub Actions in your project can change under you.",
+  "site": "https://pin-check.flisk.si",
+  "repo": "flisk-sh/pin-check",
+  "group": "Check your work",
+  "icon": "pin-check"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Flisk Search",
+  "text": "Search the web and the map in one box. Free, no account.",
+  "site": "https://search.flisk.si",
+  "repo": "flisk-sh/search",
+  "group": "Everyday",
+  "icon": "search"
+}

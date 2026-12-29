@@ -1,0 +1,8 @@
+{
+  "name": "Run My Agents",
+  "text": "Claude Code, simplified. No server and no keys.",
+  "site": "https://run-my-agents.flisk.si",
+  "repo": "flisk-sh/run-my-agents",
+  "group": "Build and run",
+  "icon": "run-my-agents"
+}

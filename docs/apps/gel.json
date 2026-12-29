@@ -1,0 +1,8 @@
+{
+  "name": "GEL",
+  "text": "Checks every pull request for what AI coding agents ship by mistake.",
+  "site": "https://gel.flisk.si",
+  "repo": "flisk-sh/gel",
+  "group": "Check your work",
+  "icon": "gel"
+}

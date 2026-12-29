@@ -1,0 +1,8 @@
+{
+  "name": "Email Domain Score",
+  "text": "Find out if your mail goes to spam, or if someone can send as you.",
+  "site": "https://mail-score.flisk.si",
+  "repo": "flisk-sh/mail-score",
+  "group": "Check your work",
+  "icon": "mail-score"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Flisk Platform",
+  "text": "Connect your website to deploys, AI, analytics and checks in one place.",
+  "site": "https://platform.flisk.si",
+  "repo": "flisk-sh/platform",
+  "group": "Build and run",
+  "icon": "platform"
+}

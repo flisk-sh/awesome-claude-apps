@@ -1,0 +1,8 @@
+{
+  "name": "Flisk Library",
+  "text": "Search and read the encyclopedia in 36 languages, with its sources.",
+  "site": "https://library.flisk.si",
+  "repo": "flisk-sh/library",
+  "group": "Everyday",
+  "icon": "library"
+}

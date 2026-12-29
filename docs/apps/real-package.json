@@ -1,0 +1,8 @@
+{
+  "name": "Real Package",
+  "text": "Check that an npm or PyPI package is real before you install it.",
+  "site": "https://real-package.flisk.si",
+  "repo": "flisk-sh/real-package",
+  "group": "Check your work",
+  "icon": "real-package"
+}

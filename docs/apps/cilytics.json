@@ -1,0 +1,8 @@
+{
+  "name": "Cilytics",
+  "text": "See which CI runs are red, slow or flaky, for a whole GitHub organization.",
+  "site": "https://cilytics.flisk.si",
+  "repo": "flisk-sh/cilytics",
+  "group": "Check your work",
+  "icon": "cilytics"
+}
