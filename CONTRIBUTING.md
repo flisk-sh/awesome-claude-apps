@@ -27,4 +27,4 @@ We say no to something that hides what it does with a person's data, asks for a 
 
 ## Change the code
 
-`node --test` and `node build.mjs --check` need no install. `bun site.mjs` makes the website in `dist/`. The decisions are in [docs/adr](docs/adr).
+`node --test` and `node kit/build.mjs --check` need no install. `bun kit/site.mjs` makes the website in `dist/`. The decisions are in [docs/adr](docs/adr).

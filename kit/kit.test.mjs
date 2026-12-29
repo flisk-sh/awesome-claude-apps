@@ -2,17 +2,18 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { md, render } from './build.mjs';
-import { KIND } from './kind.mjs';
+import { KIND } from '../kind.mjs';
 import { ADD_URL, FOLDER, problemsOf, readEntries } from './list.mjs';
 import { loadCatalog, readCatalog, withNumbers } from './ranker.mjs';
-import { llms, page } from './site.mjs';
+import { llms, page, ranked } from './site.mjs';
+import { fingerprint, stampOf } from './stamp.mjs';
 
 const good = { name: 'Good', text: 'It does one thing.', site: 'https://example.com', repo: 'me/good', group: KIND.groups.at(-1).title, ...KIND.example };
 const NOW = Date.parse('2026-12-29T12:00:00Z');
 const catalog = (items, updated = '2026-12-29T10:00:00Z') => readCatalog({ version: 1, updated, items }, NOW);
 
 test('every file in the list is right', () => {
-  assert.equal(readEntries().length, readdirSync(new URL(FOLDER, import.meta.url)).length);
+  assert.equal(readEntries().length, readdirSync(new URL(`../${FOLDER}`, import.meta.url)).length);
 });
 
 test('the example behind "Add yours" passes our own check', () => {
@@ -63,7 +64,7 @@ test('the README, the website and llms.txt hold every entry', () => {
 });
 
 test('the site has the address of the catalog in its Cloudflare settings', () => {
-  assert.ok(readFileSync(new URL('wrangler.toml', import.meta.url), 'utf8').includes(`pattern = "${KIND.site.replace('https://', '')}"`));
+  assert.ok(readFileSync(new URL('../wrangler.toml', import.meta.url), 'utf8').includes(`pattern = "${KIND.site.replace('https://', '')}"`));
 });
 
 test('the numbers are read from the Ranker repository on GitHub, and a failed read is an error', async () => {
@@ -73,4 +74,35 @@ test('the numbers are read from the Ranker repository on GitHub, and a failed re
   // Not ranker.flisk.si: it answers 403 to a GitHub runner.
   assert.deepEqual(asked, ['https://raw.githubusercontent.com/flisk-sh/awesome-github-repos/catalog/catalog.json']);
   await assert.rejects(loadCatalog(answer(false, 404)), /answered 404/);
+});
+
+test('the list starts with what rises, and only that has a place', () => {
+  const e = (id, week) => ({ ...good, id, name: id, week, slug: id });
+  assert.deepEqual(ranked([e('b'), e('c', 5), e('a'), e('d', 9)]).map((x) => x.id), ['d', 'c', 'a', 'b']);
+  const html = page([e('b'), e('c', 5)]);
+  assert.match(html, /id="c"[^>]*>\n<span class="n">1</);
+  assert.match(html, /id="b"[^>]*>\n<span class="n"></);
+});
+
+test('an entry can have a button, such as Play', () => {
+  const before = KIND.button;
+  try {
+    KIND.button = (e) => (e.id === 'game' ? 'Play' : '');
+    const html = page([{ ...good, id: 'game', name: 'Chess' }, { ...good, id: 'tool' }]);
+    assert.match(html, /<a class="pill go" href="https:\/\/example\.com">Play<span class="hidden"> Chess</);
+    assert.equal(html.split('class="pill go"').length, 2);
+  } finally {
+    if (before) KIND.button = before; else delete KIND.button;
+  }
+});
+
+test('the search box has the cursor when the page opens, and nothing else does', () => {
+  const html = page([]);
+  assert.equal(html.match(/<[^>]*\sautofocus[\s>]/g)?.length, 1);
+  assert.match(html, /<input id="q" type="search" autofocus /);
+});
+
+test('nobody changed the kit here: it comes from flisk-sh/listing-template', () => {
+  const kit = new URL('./', import.meta.url);
+  assert.equal(fingerprint(kit), stampOf(kit), 'Change kit/ in flisk-sh/listing-template, and run there: node kit/stamp.mjs');
 });

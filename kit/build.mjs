@@ -1,10 +1,11 @@
 // README.md is made from the list. Never edit it by hand.
-//   node build.mjs          writes README.md (a merge to main and a daily job do this)
-//   node build.mjs --check  fails when a file in the list is not right
+//   node kit/build.mjs          writes README.md (a merge to main and a daily job do this)
+//   node kit/build.mjs --check  fails when a file in the list is not right
 import { writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
-import { KIND } from './kind.mjs';
+import { KIND } from '../kind.mjs';
 import { ADD_URL, FOLDER, groupsOf, readEntries } from './list.mjs';
+import { otherLists } from './lists.mjs';
 import { loadCatalog, withNumbers } from './ranker.mjs';
 
 const RAW = 'https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/';
@@ -35,14 +36,14 @@ export function render(entries) {
   const groups = groupsOf(entries);
   const ours = groups.filter((g) => g.by === 'flisk').flatMap((g) => g.items).length;
   const others = entries.length - ours;
-  return `<!-- Made by build.mjs from ${FOLDER}. Do not change it here: see CONTRIBUTING.md -->
+  return `<!-- Made by kit/build.mjs from ${FOLDER}. Do not change it here: see CONTRIBUTING.md -->
 <div align="center">
 
 <img src="${RAW}${KIND.icon}.svg" width="88" height="88" alt="">
 
 # ${KIND.title}
 
-**${KIND.lede}**
+**${KIND.headline} ${KIND.lede}**
 
 ${ours} by [Flisk](https://flisk.si)${others ? `, then ${others} from other people` : ''}.
 
@@ -64,7 +65,7 @@ ${groups.map((g) => `## ${g.title}\n\n${g.about ? `${g.about}\n\n` : ''}${board(
 
 | List | What it is for |
 | --- | --- |
-${KIND.more.map(([name, url, what]) => `| [${name}](${url}) | ${what} |`).join('\n')}
+${otherLists.map((l) => `| [${l.title}](${l.repo}) | ${l.what} |`).join('\n')}
 
 ## Before you use one
 
@@ -83,7 +84,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   try {
     const entries = readEntries();
     if (check) console.log(`${entries.length} entries are written correctly`);
-    else writeFileSync(new URL('README.md', import.meta.url), render(withNumbers(entries, await loadCatalog())));
+    else writeFileSync(new URL('../README.md', import.meta.url), render(withNumbers(entries, await loadCatalog())));
   } catch (e) {
     // A file from outside decides what is in these words, so a line break in them must not look like a line of ours.
     for (const line of e.message.split('\n')) console.error(line.replace(/[\r\n]+/g, ' '));

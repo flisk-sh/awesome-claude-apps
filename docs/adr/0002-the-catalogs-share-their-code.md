@@ -1,6 +1,6 @@
 # 0002: The apps and agents catalogs share their code
 
-Status: accepted, 2026-12-29
+Status: replaced by [0004](0004-the-look-comes-from-listing-template.md), 2026-12-29
 
 ## Context
 
