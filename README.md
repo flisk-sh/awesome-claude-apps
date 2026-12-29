@@ -1,4 +1,4 @@
-<!-- Made by build.mjs from docs/apps/. Do not change it here: see CONTRIBUTING.md -->
+<!-- Made by kit/build.mjs from docs/apps/. Do not change it here: see CONTRIBUTING.md -->
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/studio.svg" width="88" height="88" alt="">
@@ -662,6 +662,7 @@ Control Claude Code, Codex and more from any computer or phone.
 | [Awesome Claude Skills](https://github.com/flisk-sh/awesome-claude-skills) | Teach Claude a job |
 | [Awesome Claude Agents](https://github.com/flisk-sh/awesome-claude-agents) | Workers that finish a job |
 | [Awesome MCP Servers](https://github.com/flisk-sh/awesome-mcp-servers) | Tools that Claude can use |
+| [DevEx Roadmap](https://github.com/flisk-sh/roadmap) | Compare developer tools |
 
 ## Before you use one
 
