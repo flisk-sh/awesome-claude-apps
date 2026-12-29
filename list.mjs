@@ -31,7 +31,7 @@ const byName = (a, b) => a.name.localeCompare(b.name, 'en');
 /** Every entry with its id, in the order of its name. Throws with everything that is wrong. */
 export function readEntries(folder = here(FOLDER)) {
   const bad = [];
-  const entries = readdirSync(folder).sort().map((file) => {
+  const entries = readdirSync(folder).sort((a, b) => (a < b ? -1 : 1)).map((file) => {
     const id = file.replace(/\.json$/, '');
     try {
       if (!file.endsWith('.json')) throw new Error('its name has to end with .json');

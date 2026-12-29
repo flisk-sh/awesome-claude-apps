@@ -79,13 +79,14 @@ One small file, in your browser, and nothing to install: **[add yours](${ADD_URL
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
+  const check = process.argv[2] === '--check';
   try {
     const entries = readEntries();
-    if (process.argv[2] === '--check') console.log(`${entries.length} entries are written correctly`);
+    if (check) console.log(`${entries.length} entries are written correctly`);
     else writeFileSync(new URL('README.md', import.meta.url), render(withNumbers(entries, await loadCatalog())));
   } catch (e) {
     // A file from outside decides what is in these words, so a line break in them must not look like a line of ours.
-    for (const line of e.message.split('\n')) console.error(line.replace(/\r/g, ' '));
+    for (const line of e.message.split('\n')) console.error(line.replace(/[\r\n]+/g, ' '));
     process.exitCode = 1;
   }
 }
