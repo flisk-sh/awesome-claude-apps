@@ -55,7 +55,7 @@ export function page(entries) {
     facts: `\n<script type="application/ld+json">${JSON.stringify(facts).replace(/</g, '\\u003c')}</script>`,
     body: `<header class="top"><h1>${esc(KIND.title)}</h1>
 <p class="lede">${esc(KIND.lede)} ${esc(KIND.about)}</p>
-<form class="find" role="search"><label class="hidden" for="q">Search the list</label><input id="q" type="search" placeholder="Search ${entries.length} ${KIND.id}" autocomplete="off">
+<form class="find" role="search"><label class="hidden" for="q">Search the list</label><input id="q" type="search" autofocus placeholder="Search ${entries.length} ${KIND.id}" autocomplete="off">
 <label class="sort"><input id="rising" type="checkbox"> Most stars this week first</label></form>
 <p id="count" role="status" class="note"></p></header>
 <ol class="cards" id="ranked" hidden></ol>
