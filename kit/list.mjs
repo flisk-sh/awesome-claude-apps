@@ -1,6 +1,6 @@
 // The list: one file for each entry in docs/<kind>/ (docs/adr/0001). The name of the file is the id.
 import { readdirSync, readFileSync } from 'node:fs';
-import { KIND } from './kind.mjs';
+import { KIND } from '../kind.mjs';
 
 const here = (p) => new URL(p, import.meta.url);
 export const FOLDER = `docs/${KIND.id}/`;
@@ -29,7 +29,7 @@ export function problemsOf(id, e) {
 const byName = (a, b) => a.name.localeCompare(b.name, 'en');
 
 /** Every entry with its id, in the order of its name. Throws with everything that is wrong. */
-export function readEntries(folder = here(FOLDER)) {
+export function readEntries(folder = here(`../${FOLDER}`)) {
   const bad = [];
   const entries = readdirSync(folder).sort((a, b) => (a < b ? -1 : 1)).map((file) => {
     const id = file.replace(/\.json$/, '');

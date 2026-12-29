@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - run: node build.mjs --check
+      - run: node kit/build.mjs --check
       - run: node --test
 
   readme:
@@ -38,7 +38,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
-      - run: node build.mjs
+      - run: node kit/build.mjs
       - name: Commit README.md when it changed
         run: |
           git diff --quiet -- README.md && exit 0
