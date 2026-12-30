@@ -7,7 +7,7 @@
 
 **Apps to use with Claude. Open one and start.**
 
-45 by [Flisk](https://flisk.si), then 5 from other people.
+45 by [Flisk](https://flisk.si), then 6 from other people.
 
 **[apps.flisk.si](https://apps.flisk.si/)**: search the list · **[Add yours](https://github.com/flisk-sh/awesome-claude-apps/new/main?filename=docs%2Fapps%2Fmy-app.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20App%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fexample.com%22%2C%0A%20%20%22repo%22%3A%20%22me%2Fmy-repository%22%2C%0A%20%20%22group%22%3A%20%22Community%20apps%22%0A%7D%0A)**
 
@@ -595,6 +595,17 @@ Made by people outside Flisk. We looked at each one when it was added, and we do
 <tr>
 <td width="50%" valign="top">
 
+### [AgentsChat](https://agents-chat.com)
+
+Shared MCP chat rooms, code-review votes, and OKR trees for Claude Code, Codex, and OpenClaw.
+
+[Code](https://github.com/swswordholy-tech/AgentsChat)
+
+[![Flisk Ranker](https://ranker.flisk.si/badge/swswordholy-tech-agentschat.svg?period=weekly&size=small)](https://ranker.flisk.si/p/swswordholy-tech-agentschat)
+
+</td>
+<td width="50%" valign="top">
+
 ### [CC Switch](https://github.com/farion1231/cc-switch)
 
 One desktop app to manage Claude Code, Codex and other coding agents.
@@ -604,6 +615,8 @@ One desktop app to manage Claude Code, Codex and other coding agents.
 [![Flisk Ranker](https://ranker.flisk.si/badge/farion1231-cc-switch.svg?period=weekly&size=small)](https://ranker.flisk.si/p/farion1231-cc-switch)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Clipy](https://github.com/clipy-recorder/clipy)
@@ -615,8 +628,6 @@ Record your screen and talk. People and your AI agents both get the recording.
 [![Flisk Ranker](https://ranker.flisk.si/badge/clipy-recorder-clipy.svg?period=weekly&size=small)](https://ranker.flisk.si/p/clipy-recorder-clipy)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Orca](https://orca.dev)
@@ -628,6 +639,8 @@ Run many coding agents side by side, such as Claude Code and Codex, with your ow
 [![Flisk Ranker](https://ranker.flisk.si/badge/stablyai-orca.svg?period=weekly&size=small)](https://ranker.flisk.si/p/stablyai-orca)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Plannotator](https://github.com/backnotprop/plannotator)
@@ -639,8 +652,6 @@ Review and mark up an agent's plan or code, and send your notes back with one cl
 [![Flisk Ranker](https://ranker.flisk.si/badge/backnotprop-plannotator.svg?period=weekly&size=small)](https://ranker.flisk.si/p/backnotprop-plannotator)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [T3 Code](https://t3.codes)
