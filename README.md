@@ -579,9 +579,9 @@ A Flisk demo made for one person, from what they build.
 
 Live sites made with AI models, side by side.
 
-[Code](https://github.com/flisk-sh/websites)
+[Code](https://github.com/flisk-sh/awesome-ai-built-websites)
 
-[![Flisk Ranker](https://ranker.flisk.si/badge/flisk-sh-websites.svg?period=weekly&size=small)](https://ranker.flisk.si/p/flisk-sh-websites)
+
 
 </td>
 </tr>
