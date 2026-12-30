@@ -230,7 +230,7 @@ Share an app that runs on your GitHub as a public link.
 
 [Code](https://github.com/flisk-sh/live-preview)
 
-
+[![Flisk Ranker](https://ranker.flisk.si/badge/flisk-sh-live-preview.svg?period=weekly&size=small)](https://ranker.flisk.si/p/flisk-sh-live-preview)
 
 </td>
 </tr>
