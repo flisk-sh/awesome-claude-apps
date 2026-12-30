@@ -663,6 +663,7 @@ Control Claude Code, Codex and more from any computer or phone.
 | [Awesome Claude Agents](https://github.com/flisk-sh/awesome-claude-agents) | Workers that finish a job |
 | [Awesome MCP Servers](https://github.com/flisk-sh/awesome-mcp-servers) | Tools that Claude can use |
 | [DevEx Roadmap](https://github.com/flisk-sh/roadmap) | Compare developer tools |
+| [Awesome AI Built Websites](https://github.com/flisk-sh/awesome-ai-built-websites) | Live sites made with AI models, side by side |
 
 ## Before you use one
 
