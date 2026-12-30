@@ -1,0 +1,7 @@
+{
+  "name": "TailRemote",
+  "text": "Install a small native host on macOS, Windows, or Linux and control its screen from any browser over Tailscale or a local network.",
+  "site": "https://tailremote.com",
+  "repo": "lewisorton/tailremote",
+  "group": "Community apps"
+}
