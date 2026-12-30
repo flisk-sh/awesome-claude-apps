@@ -533,7 +533,7 @@ A map of tools for developers that the community edits.
 
 [Code](https://github.com/flisk-sh/roadmap)
 
-[![Flisk Ranker](https://ranker.flisk.si/badge/flisk-sh-roadmap.svg?period=weekly&size=small)](https://ranker.flisk.si/p/flisk-sh-roadmap)
+
 
 </td>
 </tr>
@@ -581,7 +581,7 @@ Live sites made with AI models, side by side.
 
 [Code](https://github.com/flisk-sh/awesome-ai-built-websites)
 
-
+[![Flisk Ranker](https://ranker.flisk.si/badge/flisk-sh-awesome-ai-built-websites.svg?period=weekly&size=small)](https://ranker.flisk.si/p/flisk-sh-awesome-ai-built-websites)
 
 </td>
 </tr>
