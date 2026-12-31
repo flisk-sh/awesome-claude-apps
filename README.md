@@ -533,7 +533,7 @@ A map of tools for developers that the community edits.
 
 [Code](https://github.com/flisk-sh/roadmap)
 
-[![Flisk Ranker](https://ranker.flisk.si/badge/flisk-sh-roadmap.svg?period=weekly&size=small)](https://ranker.flisk.si/p/flisk-sh-roadmap)
+
 
 </td>
 </tr>
@@ -649,7 +649,7 @@ Make videos, pictures, music and speech with AI models from many makers, in your
 
 [Code](https://github.com/AL-Global-Org/martllm)
 
-
+[![Flisk Ranker](https://ranker.flisk.si/badge/al-global-org-martllm.svg?period=weekly&size=small)](https://ranker.flisk.si/p/al-global-org-martllm)
 
 </td>
 <td width="50%" valign="top">
