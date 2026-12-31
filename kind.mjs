@@ -23,4 +23,6 @@ export const KIND = {
   // Fields only this catalog has: name -> [is it right?, what to write]
   fields: {},
   facts: () => [],
+  // The kind in Flisk Ranker whose rising repos the page shows as "Trending today".
+  rising: 'apps',
 };
