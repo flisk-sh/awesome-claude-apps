@@ -7,7 +7,7 @@
 
 **Apps to use with Claude. Open one and start.**
 
-45 by [Flisk](https://flisk.si), then 10 from other people.
+45 by [Flisk](https://flisk.si), then 12 from other people.
 
 **[apps.flisk.si](https://apps.flisk.si/)**: search the list · **[Add yours](https://github.com/flisk-sh/awesome-claude-apps/new/main?filename=docs%2Fapps%2Fmy-app.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20App%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fexample.com%22%2C%0A%20%20%22repo%22%3A%20%22me%2Fmy-repository%22%2C%0A%20%20%22group%22%3A%20%22Community%20apps%22%0A%7D%0A)**
 
@@ -650,6 +650,30 @@ Make videos, pictures, music and speech with AI models from many makers, in your
 [Code](https://github.com/AL-Global-Org/martllm)
 
 [![Flisk Ranker](https://ranker.flisk.si/badge/al-global-org-martllm.svg?period=weekly&size=small)](https://ranker.flisk.si/p/al-global-org-martllm)
+
+</td>
+<td width="50%" valign="top">
+
+### [OmniRoute](https://omniroute.online)
+
+Routes AI requests across multiple providers through one endpoint, tracks free-tier quotas, and compresses prompts to extend usage.
+
+[Code](https://github.com/cheaper-inference/omniroute)
+
+[![Flisk Ranker](https://ranker.flisk.si/badge/cheaper-inference-omniroute.svg?period=weekly&size=small)](https://ranker.flisk.si/p/cheaper-inference-omniroute)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Open Workspace](https://openworkspace.io/)
+
+Self-hosted workspace with office editors, chat, mail, and automation where AI agents work alongside your team under shared permissions.
+
+[Code](https://github.com/dream-num/openworkspace)
+
+[![Flisk Ranker](https://ranker.flisk.si/badge/dream-num-openworkspace.svg?period=weekly&size=small)](https://ranker.flisk.si/p/dream-num-openworkspace)
 
 </td>
 <td width="50%" valign="top">
