@@ -1,0 +1,7 @@
+{
+  "name": "OmniRoute",
+  "text": "Routes AI requests across multiple providers through one endpoint, tracks free-tier quotas, and compresses prompts to extend usage.",
+  "site": "https://omniroute.online",
+  "repo": "cheaper-inference/omniroute",
+  "group": "Community apps"
+}
