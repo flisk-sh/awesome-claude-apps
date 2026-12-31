@@ -1,0 +1,7 @@
+{
+  "name": "dsh-purge Community",
+  "text": "Manages DeepSeek Harness local prompts, settings, backups, and rollbacks to help AI agents run tasks more smoothly.",
+  "site": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
+  "repo": "kingcharleslzy-ai/dsh-purge",
+  "group": "Community apps"
+}
