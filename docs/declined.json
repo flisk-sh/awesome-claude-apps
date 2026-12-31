@@ -2,5 +2,13 @@
  {
   "repo": "recompdev/tequila",
   "why": "It is a game compatibility runtime and shader mod for GTA V on Windows with no connection to Claude or any AI agent."
+ },
+ {
+  "repo": "physicsdolphin/nv-uefi-unlocker",
+  "why": "The repository exists to bypass manufacturer hardware limits on NVIDIA GPUs by modifying pre-boot firmware behavior, which constitutes unauthorized hardware manipulation and deception."
+ },
+ {
+  "repo": "clash-verge-rev/clash-verge-rev",
+  "why": "The README contains promotional content that exists to deceive or harm people by advertising paid proxy and AI services."
  }
 ]
