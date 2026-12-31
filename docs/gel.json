@@ -60,6 +60,7 @@
     "security-txt-expiry": "report"
   },
   "status": "experimental",
+  "finished": { "what": "Opened an app from the list", "event": ["open_entry"] },
   "owner": "@odykyi",
   "repo_health": {
     "inherit": [
