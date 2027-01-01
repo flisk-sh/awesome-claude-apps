@@ -18,5 +18,17 @@
  {
   "repo": "margbug01/mydouyin",
   "why": "It is a consumer media client for video and novel platforms with no connection to Claude or AI agent workflows."
+ },
+ {
+  "repo": "anefzaoui/misterdownloadmanager",
+  "why": "The description calls it 'the ultimate' download manager, which is a claim of being the best rather than stating what it does, and it has no specific connection to Claude or AI agents."
+ },
+ {
+  "repo": "margbug01/mydouyin",
+  "why": "It aggregates third-party video platforms with features like borrowed membership and credential management that likely bypass platform terms and may deceive or harm rights holders."
+ },
+ {
+  "repo": "huaotem-bot/gezi-downloader",
+  "why": "The tool exists to bypass cloud storage providers' terms of service by scraping non-public interfaces and downloading copyrighted content without authorization, which facilitates deception and potential harm to service providers and rights holders."
  }
 ]
