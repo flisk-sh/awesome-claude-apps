@@ -10,5 +10,13 @@
  {
   "repo": "clash-verge-rev/clash-verge-rev",
   "why": "The README contains promotional content that exists to deceive or harm people by advertising paid proxy and AI services."
+ },
+ {
+  "repo": "anefzaoui/misterdownloadmanager",
+  "why": "It is a general-purpose GUI download manager that does not help Claude or AI agents, and its description calls itself 'the ultimate,' which is a claim of being the best rather than a plain statement of what it does."
+ },
+ {
+  "repo": "margbug01/mydouyin",
+  "why": "It is a consumer media client for video and novel platforms with no connection to Claude or AI agent workflows."
  }
 ]
