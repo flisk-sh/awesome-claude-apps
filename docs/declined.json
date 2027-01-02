@@ -42,5 +42,13 @@
  {
   "repo": "huaotem-bot/gezi-downloader",
   "why": "It is a Windows GUI download manager for Chinese cloud storage services and does not help Claude or any AI agent."
+ },
+ {
+  "repo": "anefzaoui/misterdownloadmanager",
+  "why": "The README violates the no-praise rule by repeatedly claiming the project is faster and better than competitors."
+ },
+ {
+  "repo": "huaotem-bot/gezi-downloader",
+  "why": "The repository is a Windows desktop downloader for Chinese cloud storage services that accesses non-public interfaces, with no clear connection to Claude or AI agents and no public demonstration that it works today without sales contact."
  }
 ]
