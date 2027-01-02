@@ -7,7 +7,7 @@
 
 **Apps to use with Claude. Open one and start.**
 
-45 by [Flisk](https://flisk.si), then 14 from other people.
+45 by [Flisk](https://flisk.si), then 15 from other people.
 
 **[apps.flisk.si](https://apps.flisk.si/)**: search the list · **[Add yours](https://github.com/flisk-sh/awesome-claude-apps/new/main?filename=docs%2Fapps%2Fmy-app.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20App%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fexample.com%22%2C%0A%20%20%22repo%22%3A%20%22me%2Fmy-repository%22%2C%0A%20%20%22group%22%3A%20%22Community%20apps%22%0A%7D%0A)**
 
@@ -654,6 +654,19 @@ Manages DeepSeek Harness local prompts, settings, backups, and rollbacks to help
 </td>
 <td width="50%" valign="top">
 
+### [GenPlenty](https://genplenty.com/)
+
+Ask Claude Code to estimate the credit cost of animating a product photo before making the video.
+
+
+
+
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [MarkItDown](https://github.com/microsoft/markitdown)
 
 Converts PDFs, Word, PowerPoint, Excel, images, audio, HTML, and other files into Markdown for use with LLMs and text analysis pipelines.
@@ -663,8 +676,6 @@ Converts PDFs, Word, PowerPoint, Excel, images, audio, HTML, and other files int
 [![Flisk Ranker](https://ranker.flisk.si/badge/microsoft-markitdown.svg?period=weekly&size=small)](https://ranker.flisk.si/p/microsoft-markitdown)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [MartLLM](https://martllm.com)
@@ -676,6 +687,8 @@ Make videos, pictures, music and speech with AI models from many makers, in your
 [![Flisk Ranker](https://ranker.flisk.si/badge/al-global-org-martllm.svg?period=weekly&size=small)](https://ranker.flisk.si/p/al-global-org-martllm)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [OmniRoute](https://omniroute.online)
@@ -687,8 +700,6 @@ Routes AI requests across multiple providers through one endpoint, tracks free-t
 [![Flisk Ranker](https://ranker.flisk.si/badge/cheaper-inference-omniroute.svg?period=weekly&size=small)](https://ranker.flisk.si/p/cheaper-inference-omniroute)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Open Workspace](https://openworkspace.io/)
@@ -700,6 +711,8 @@ Self-hosted workspace with office editors, chat, mail, and automation where AI a
 [![Flisk Ranker](https://ranker.flisk.si/badge/dream-num-openworkspace.svg?period=weekly&size=small)](https://ranker.flisk.si/p/dream-num-openworkspace)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Orca](https://orca.dev)
@@ -711,8 +724,6 @@ Run many coding agents side by side, such as Claude Code and Codex, with your ow
 [![Flisk Ranker](https://ranker.flisk.si/badge/stablyai-orca.svg?period=weekly&size=small)](https://ranker.flisk.si/p/stablyai-orca)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Plannotator](https://github.com/backnotprop/plannotator)
@@ -724,6 +735,8 @@ Review and mark up an agent's plan or code, and send your notes back with one cl
 [![Flisk Ranker](https://ranker.flisk.si/badge/backnotprop-plannotator.svg?period=weekly&size=small)](https://ranker.flisk.si/p/backnotprop-plannotator)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [rustyfiles](https://rustyfiles.com)
@@ -735,8 +748,6 @@ You can browse, copy, and manage files with tabs, dual panes, archive previews, 
 [![Flisk Ranker](https://ranker.flisk.si/badge/gelenmedya-rustyfiles.svg?period=weekly&size=small)](https://ranker.flisk.si/p/gelenmedya-rustyfiles)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [T3 Code](https://t3.codes)
@@ -748,6 +759,8 @@ Control Claude Code, Codex and more from any computer or phone.
 [![Flisk Ranker](https://ranker.flisk.si/badge/pingdotgg-t3code.svg?period=weekly&size=small)](https://ranker.flisk.si/p/pingdotgg-t3code)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [TailRemote](https://tailremote.com)
