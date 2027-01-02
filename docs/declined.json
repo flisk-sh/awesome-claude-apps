@@ -30,5 +30,17 @@
  {
   "repo": "huaotem-bot/gezi-downloader",
   "why": "The tool exists to bypass cloud storage providers' terms of service by scraping non-public interfaces and downloading copyrighted content without authorization, which facilitates deception and potential harm to service providers and rights holders."
+ },
+ {
+  "repo": "anefzaoui/misterdownloadmanager",
+  "why": "It is a GUI download manager that does not help Claude or any AI agent, so it fails the relevance rule."
+ },
+ {
+  "repo": "margbug01/mydouyin",
+  "why": "It is a consumer media client for video and novel platforms with no connection to Claude or AI agents."
+ },
+ {
+  "repo": "huaotem-bot/gezi-downloader",
+  "why": "It is a Windows GUI download manager for Chinese cloud storage services and does not help Claude or any AI agent."
  }
 ]
