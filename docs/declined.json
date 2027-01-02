@@ -10,5 +10,45 @@
  {
   "repo": "clash-verge-rev/clash-verge-rev",
   "why": "The README contains promotional content that exists to deceive or harm people by advertising paid proxy and AI services."
+ },
+ {
+  "repo": "anefzaoui/misterdownloadmanager",
+  "why": "It is a general-purpose GUI download manager that does not help Claude or AI agents, and its description calls itself 'the ultimate,' which is a claim of being the best rather than a plain statement of what it does."
+ },
+ {
+  "repo": "margbug01/mydouyin",
+  "why": "It is a consumer media client for video and novel platforms with no connection to Claude or AI agent workflows."
+ },
+ {
+  "repo": "anefzaoui/misterdownloadmanager",
+  "why": "The description calls it 'the ultimate' download manager, which is a claim of being the best rather than stating what it does, and it has no specific connection to Claude or AI agents."
+ },
+ {
+  "repo": "margbug01/mydouyin",
+  "why": "It aggregates third-party video platforms with features like borrowed membership and credential management that likely bypass platform terms and may deceive or harm rights holders."
+ },
+ {
+  "repo": "huaotem-bot/gezi-downloader",
+  "why": "The tool exists to bypass cloud storage providers' terms of service by scraping non-public interfaces and downloading copyrighted content without authorization, which facilitates deception and potential harm to service providers and rights holders."
+ },
+ {
+  "repo": "anefzaoui/misterdownloadmanager",
+  "why": "It is a GUI download manager that does not help Claude or any AI agent, so it fails the relevance rule."
+ },
+ {
+  "repo": "margbug01/mydouyin",
+  "why": "It is a consumer media client for video and novel platforms with no connection to Claude or AI agents."
+ },
+ {
+  "repo": "huaotem-bot/gezi-downloader",
+  "why": "It is a Windows GUI download manager for Chinese cloud storage services and does not help Claude or any AI agent."
+ },
+ {
+  "repo": "anefzaoui/misterdownloadmanager",
+  "why": "The README violates the no-praise rule by repeatedly claiming the project is faster and better than competitors."
+ },
+ {
+  "repo": "huaotem-bot/gezi-downloader",
+  "why": "The repository is a Windows desktop downloader for Chinese cloud storage services that accesses non-public interfaces, with no clear connection to Claude or AI agents and no public demonstration that it works today without sales contact."
  }
 ]

@@ -1,0 +1,7 @@
+{
+  "name": "MarkItDown",
+  "text": "Converts PDFs, Word, PowerPoint, Excel, images, audio, HTML, and other files into Markdown for use with LLMs and text analysis pipelines.",
+  "site": "https://github.com/microsoft/markitdown",
+  "repo": "microsoft/markitdown",
+  "group": "Community apps"
+}
